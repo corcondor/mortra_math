@@ -1,0 +1,42 @@
+{
+  "scope": "CPU verified labels; no GPU training",
+  "config": {
+    "out": "halo_submission/data",
+    "train": 480,
+    "test": 96,
+    "samples": 16,
+    "seed": 202612300,
+    "proposals": 16,
+    "reuse_smoke": false
+  },
+  "train_n": 480,
+  "eval_n": 96,
+  "train_dims": [
+    4,
+    5,
+    6,
+    7
+  ],
+  "eval_dims": [
+    8,
+    9,
+    10
+  ],
+  "duplicate_exact_tensors": 0,
+  "verified_train_candidates": 8927,
+  "rejected_train_candidates": 491,
+  "groups_with_valid_cost_signal": 469,
+  "groups_with_distinct_rewards": 480,
+  "mean_group_size": 8.0,
+  "train_initial": 9739,
+  "train_best": 8144,
+  "eval_initial": 5237,
+  "eval_teacher": 4499,
+  "eval_teacher_verified": 96,
+  "sha256": {
+    "sft.jsonl": "1a5d9fc99af23809a6736b909d94d8c28ed9a4e5b3ce9d822c224461bcac2d9f",
+    "offline_grpo.jsonl": "c2cd6365c0a3ddd498e07b2c5c31744edaf733830c17b86b797b8aeb509e48e2",
+    "eval.jsonl": "74df2fdfdda62091fe9a3b0dd44d0766d75db08285498b601e2f00f773df68ea"
+  },
+  "seconds": 16.076030780000025
+}
