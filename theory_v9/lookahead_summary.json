@@ -1,0 +1,177 @@
+{
+  "runs": [
+    {
+      "train": {
+        "problems": 120,
+        "groups": 280,
+        "labels": 1911,
+        "seed": 202612030524,
+        "train_mae": 0.18504010467883913,
+        "seconds": 4.404739565999989
+      },
+      "test_n": 36,
+      "test_seed": 202612030523,
+      "dims": [
+        8,
+        9,
+        10
+      ],
+      "initial": 1953,
+      "teacher": 1697,
+      "totals": {
+        "greedy": {
+          "cost": 1551,
+          "calls": 144,
+          "seconds": 0.7165576449999662
+        },
+        "random": {
+          "cost": 1611,
+          "calls": 144,
+          "seconds": 0.7169615539997949
+        },
+        "learned": {
+          "cost": 1542,
+          "calls": 144,
+          "seconds": 2.38142989399978
+        },
+        "lookahead": {
+          "cost": 1540,
+          "calls": 1374,
+          "seconds": 6.0760466630000565
+        }
+      },
+      "learned_beats_greedy": 12,
+      "learned_ties_greedy": 20,
+      "learned_loses_greedy": 4,
+      "verified_certificates": 144,
+      "coefficients_verified": 107568,
+      "seconds": 12.459445087999939
+    },
+    {
+      "train": {
+        "problems": 160,
+        "groups": 382,
+        "labels": 2651,
+        "seed": 202612030526,
+        "train_mae": 0.18848831239244654,
+        "seconds": 6.000512810000032
+      },
+      "test_n": 48,
+      "test_seed": 202612030525,
+      "dims": [
+        8,
+        9,
+        10
+      ],
+      "initial": 2646,
+      "teacher": 2271,
+      "totals": {
+        "greedy": {
+          "cost": 2096,
+          "calls": 192,
+          "seconds": 1.0117870180001773
+        },
+        "random": {
+          "cost": 2170,
+          "calls": 192,
+          "seconds": 0.9755193720005764
+        },
+        "learned": {
+          "cost": 2096,
+          "calls": 192,
+          "seconds": 3.285964421000358
+        },
+        "lookahead": {
+          "cost": 2084,
+          "calls": 1806,
+          "seconds": 8.584706332999758
+        }
+      },
+      "learned_beats_greedy": 9,
+      "learned_ties_greedy": 31,
+      "learned_loses_greedy": 8,
+      "verified_certificates": 192,
+      "coefficients_verified": 143424,
+      "seconds": 17.41922884799999
+    },
+    {
+      "train": {
+        "problems": 160,
+        "groups": 376,
+        "labels": 2611,
+        "seed": 202612030528,
+        "train_mae": 0.19306458857289005,
+        "seconds": 6.114751792999982
+      },
+      "test_n": 48,
+      "test_seed": 202612030527,
+      "dims": [
+        8,
+        9,
+        10
+      ],
+      "initial": 2644,
+      "teacher": 2292,
+      "totals": {
+        "greedy": {
+          "cost": 2115,
+          "calls": 192,
+          "seconds": 1.0147885189996941
+        },
+        "random": {
+          "cost": 2194,
+          "calls": 192,
+          "seconds": 1.0200435990005872
+        },
+        "learned": {
+          "cost": 2111,
+          "calls": 192,
+          "seconds": 3.3502280299995846
+        },
+        "lookahead": {
+          "cost": 2098,
+          "calls": 1812,
+          "seconds": 8.438846712000668
+        }
+      },
+      "learned_beats_greedy": 14,
+      "learned_ties_greedy": 24,
+      "learned_loses_greedy": 10,
+      "verified_certificates": 192,
+      "coefficients_verified": 143424,
+      "seconds": 17.49927009299995
+    }
+  ],
+  "n": 132,
+  "initial": 7243,
+  "old_teacher": 6260,
+  "totals": {
+    "greedy": {
+      "cost": 5762,
+      "calls": 528,
+      "seconds": 2.7431331819998377
+    },
+    "random": {
+      "cost": 5975,
+      "calls": 528,
+      "seconds": 2.7125245250009584
+    },
+    "learned": {
+      "cost": 5749,
+      "calls": 528,
+      "seconds": 9.017622344999722
+    },
+    "lookahead": {
+      "cost": 5722,
+      "calls": 4992,
+      "seconds": 23.099599708000483
+    }
+  },
+  "outcomes": {
+    "learned_beats_greedy": 35,
+    "learned_ties_greedy": 75,
+    "learned_loses_greedy": 22
+  },
+  "certificates": 528,
+  "coefficients": 394416
+}

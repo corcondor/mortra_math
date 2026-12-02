@@ -2,6 +2,9 @@ name: MORTRA V9 exact Lean and native KickMix
 on:
   push:
     branches: ['research/mortra-v9-rank-drop-20261203']
+    paths:
+      - 'theory_v9/**'
+      - '.github/workflows/mortra-v9-verification.yml'
   workflow_dispatch:
 permissions:
   contents: read
@@ -19,7 +22,8 @@ jobs:
           "$HOME/.elan/bin/lean" --version
           "$HOME/.elan/bin/lean" -DwarningAsError=true theory_v9/RankDrop.lean | tee lean-general.log
           "$HOME/.elan/bin/lean" -DwarningAsError=true theory_v9/FiniteCertificates.lean | tee lean-finite.log
-          ! grep -E 'sorryAx|Lean.ofReduceBool|error:' lean-general.log lean-finite.log
+          "$HOME/.elan/bin/lean" -DwarningAsError=true theory_v9/LearnedCertificates.lean | tee lean-learned.log
+          ! grep -E 'sorryAx|Lean.ofReduceBool|error:' lean-general.log lean-finite.log lean-learned.log
       - uses: actions/upload-artifact@v4
         if: always()
         with:
@@ -37,7 +41,7 @@ jobs:
         run: python -m pip install 'kickmix==1.0.0' numpy
       - name: Replay certified circuits
         run: |
-          python theory_v9/circuit_check.py theory_v9/replay.json theory_v9/fresh_results.json theory_v9/qcc_result.json --native --shots 1024 --out native-v9.json
+          python theory_v9/circuit_check.py theory_v9/replay.json theory_v9/fresh_results.json theory_v9/qcc_result.json theory_v9/learned_circuits.json --native --shots 1024 --out native-v9.json
       - uses: actions/upload-artifact@v4
         if: always()
         with:
