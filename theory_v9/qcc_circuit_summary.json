@@ -1,0 +1,16 @@
+{
+  "cases": 1,
+  "circuits": 2,
+  "width_max": 36,
+  "teacher_ccx": 42,
+  "new_ccx": 42,
+  "teacher_cx": 1196,
+  "new_cx": 1196,
+  "native_shots": 0,
+  "native": false,
+  "errors": 0,
+  "kmx_hashes": [
+    "edb12e0745a2977432912f4313e1fa1dd4447fc72c37c93748fc4671d898b2bf",
+    "edb12e0745a2977432912f4313e1fa1dd4447fc72c37c93748fc4671d898b2bf"
+  ]
+}

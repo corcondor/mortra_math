@@ -1,0 +1,23 @@
+{
+  "problems": 480,
+  "dimensions": [
+    4,
+    5,
+    6,
+    7
+  ],
+  "seed": 202612030519,
+  "states": 1865,
+  "grpo_groups": 1865,
+  "valid_candidates": 11174,
+  "invalid_negative_controls": 1865,
+  "stop_targets": 415,
+  "aggregate_reductions": 2396,
+  "normalized_tensor_stream_sha256": "cf471b587150f173fc23605840dfbceec7a81016c993ea1760d7bbe34e8c2b54",
+  "seconds": 9.475440920999972,
+  "scope": "Verified teacher trajectories; no model training. One-step action space, not a finite prelisted macro. No old/fresh evaluation data used.",
+  "sha256": {
+    "sft.jsonl": "e252817fa8a45ce818b1c10d3197f4968539febd2f8e96d5478ab9e797b617f7",
+    "offline_grpo.jsonl": "18725393c87f6540e53a97c3d49484d1ade15f9421acd6b6dde7efa0af15094f"
+  }
+}
