@@ -1,0 +1,65 @@
+{
+  "config": {
+    "rounds": 4,
+    "samples": 200,
+    "maxdim": 4
+  },
+  "n": 147,
+  "before": 5534,
+  "after": 5496,
+  "improved": 11,
+  "subspaces": 249748,
+  "certificates_verified": 294,
+  "coefficients_verified": 558204,
+  "groups": {
+    "repeated_GF4": {
+      "n": 18,
+      "before": 324,
+      "after": 324,
+      "improved": 0
+    },
+    "square_zero": {
+      "n": 18,
+      "before": 414,
+      "after": 414,
+      "improved": 0
+    },
+    "mixed_local": {
+      "n": 18,
+      "before": 378,
+      "after": 378,
+      "improved": 0
+    },
+    "matrix_blocks": {
+      "n": 18,
+      "before": 378,
+      "after": 378,
+      "improved": 0
+    },
+    "alternating_blocks": {
+      "n": 18,
+      "before": 270,
+      "after": 270,
+      "improved": 0
+    },
+    "monogenic": {
+      "n": 18,
+      "before": 792,
+      "after": 792,
+      "improved": 0
+    },
+    "random": {
+      "n": 18,
+      "before": 2174,
+      "after": 2136,
+      "improved": 11
+    },
+    "field_holdout": {
+      "n": 21,
+      "before": 804,
+      "after": 804,
+      "improved": 0
+    }
+  },
+  "seconds": 10.172758470999952
+}

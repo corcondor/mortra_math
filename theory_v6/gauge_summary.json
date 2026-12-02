@@ -1,0 +1,66 @@
+{
+  "config": {
+    "rounds": 4,
+    "cap": 128,
+    "shifts": 12
+  },
+  "n": 147,
+  "before": 5537,
+  "after": 5534,
+  "improved": 2,
+  "relations": 20827,
+  "shifts": 315238,
+  "certificates_verified": 294,
+  "coefficients_verified": 558204,
+  "groups": {
+    "repeated_GF4": {
+      "n": 18,
+      "before": 324,
+      "after": 324,
+      "improved": 0
+    },
+    "square_zero": {
+      "n": 18,
+      "before": 414,
+      "after": 414,
+      "improved": 0
+    },
+    "mixed_local": {
+      "n": 18,
+      "before": 378,
+      "after": 378,
+      "improved": 0
+    },
+    "matrix_blocks": {
+      "n": 18,
+      "before": 378,
+      "after": 378,
+      "improved": 0
+    },
+    "alternating_blocks": {
+      "n": 18,
+      "before": 270,
+      "after": 270,
+      "improved": 0
+    },
+    "monogenic": {
+      "n": 18,
+      "before": 792,
+      "after": 792,
+      "improved": 0
+    },
+    "random": {
+      "n": 18,
+      "before": 2177,
+      "after": 2174,
+      "improved": 2
+    },
+    "field_holdout": {
+      "n": 21,
+      "before": 804,
+      "after": 804,
+      "improved": 0
+    }
+  },
+  "seconds": 3.0006324199998744
+}

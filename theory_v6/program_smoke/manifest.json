@@ -1,0 +1,20 @@
+{
+  "train": {
+    "n": 240,
+    "initial": 4861,
+    "teacher": 4060,
+    "improved": 210,
+    "multi_step": 116,
+    "subspaces": 108654,
+    "seconds": 3.158631570999887
+  },
+  "test": {
+    "n": 60,
+    "initial": 3306,
+    "teacher": 2810,
+    "improved": 58,
+    "multi_step": 53,
+    "subspaces": 192850,
+    "seconds": 5.994707670000025
+  }
+}
