@@ -1,0 +1,343 @@
+{
+  "before": {
+    "n": 96,
+    "valid": 0,
+    "deployed_cost": 5252,
+    "initial": 5252,
+    "teacher": 4449,
+    "lower": 864,
+    "beats_teacher": 0,
+    "matches_teacher": 0,
+    "improves_initial": 0,
+    "raw_worse_initial": 0,
+    "seconds": 1154.61016457,
+    "by_dimension": {
+      "8": {
+        "n": 32,
+        "valid": 0,
+        "deployed_cost": 1346,
+        "initial": 1346,
+        "teacher": 1143,
+        "lower": 256,
+        "beats_teacher": 0,
+        "matches_teacher": 0,
+        "improves_initial": 0,
+        "raw_worse_initial": 0
+      },
+      "9": {
+        "n": 32,
+        "valid": 0,
+        "deployed_cost": 1715,
+        "initial": 1715,
+        "teacher": 1428,
+        "lower": 288,
+        "beats_teacher": 0,
+        "matches_teacher": 0,
+        "improves_initial": 0,
+        "raw_worse_initial": 0
+      },
+      "10": {
+        "n": 32,
+        "valid": 0,
+        "deployed_cost": 2191,
+        "initial": 2191,
+        "teacher": 1878,
+        "lower": 320,
+        "beats_teacher": 0,
+        "matches_teacher": 0,
+        "improves_initial": 0,
+        "raw_worse_initial": 0
+      }
+    },
+    "by_family": {
+      "cyclic": {
+        "n": 18,
+        "valid": 0,
+        "deployed_cost": 796,
+        "initial": 796,
+        "teacher": 621,
+        "lower": 162,
+        "beats_teacher": 0,
+        "matches_teacher": 0,
+        "improves_initial": 0,
+        "raw_worse_initial": 0
+      },
+      "field": {
+        "n": 18,
+        "valid": 0,
+        "deployed_cost": 1470,
+        "initial": 1470,
+        "teacher": 1162,
+        "lower": 162,
+        "beats_teacher": 0,
+        "matches_teacher": 0,
+        "improves_initial": 0,
+        "raw_worse_initial": 0
+      },
+      "latent_rank": {
+        "n": 21,
+        "valid": 0,
+        "deployed_cost": 876,
+        "initial": 876,
+        "teacher": 779,
+        "lower": 189,
+        "beats_teacher": 0,
+        "matches_teacher": 0,
+        "improves_initial": 0,
+        "raw_worse_initial": 0
+      },
+      "random": {
+        "n": 21,
+        "valid": 0,
+        "deployed_cost": 1283,
+        "initial": 1283,
+        "teacher": 1196,
+        "lower": 189,
+        "beats_teacher": 0,
+        "matches_teacher": 0,
+        "improves_initial": 0,
+        "raw_worse_initial": 0
+      },
+      "truncated": {
+        "n": 18,
+        "valid": 0,
+        "deployed_cost": 827,
+        "initial": 827,
+        "teacher": 691,
+        "lower": 162,
+        "beats_teacher": 0,
+        "matches_teacher": 0,
+        "improves_initial": 0,
+        "raw_worse_initial": 0
+      }
+    }
+  },
+  "sft": {
+    "n": 96,
+    "valid": 58,
+    "deployed_cost": 5048,
+    "initial": 5252,
+    "teacher": 4449,
+    "lower": 864,
+    "beats_teacher": 0,
+    "matches_teacher": 1,
+    "improves_initial": 36,
+    "raw_worse_initial": 7,
+    "seconds": 364.8518725900003,
+    "by_dimension": {
+      "8": {
+        "n": 32,
+        "valid": 28,
+        "deployed_cost": 1288,
+        "initial": 1346,
+        "teacher": 1143,
+        "lower": 256,
+        "beats_teacher": 0,
+        "matches_teacher": 1,
+        "improves_initial": 15,
+        "raw_worse_initial": 3
+      },
+      "9": {
+        "n": 32,
+        "valid": 15,
+        "deployed_cost": 1662,
+        "initial": 1715,
+        "teacher": 1428,
+        "lower": 288,
+        "beats_teacher": 0,
+        "matches_teacher": 0,
+        "improves_initial": 9,
+        "raw_worse_initial": 4
+      },
+      "10": {
+        "n": 32,
+        "valid": 15,
+        "deployed_cost": 2098,
+        "initial": 2191,
+        "teacher": 1878,
+        "lower": 320,
+        "beats_teacher": 0,
+        "matches_teacher": 0,
+        "improves_initial": 12,
+        "raw_worse_initial": 0
+      }
+    },
+    "by_family": {
+      "cyclic": {
+        "n": 18,
+        "valid": 13,
+        "deployed_cost": 747,
+        "initial": 796,
+        "teacher": 621,
+        "lower": 162,
+        "beats_teacher": 0,
+        "matches_teacher": 0,
+        "improves_initial": 13,
+        "raw_worse_initial": 0
+      },
+      "field": {
+        "n": 18,
+        "valid": 12,
+        "deployed_cost": 1341,
+        "initial": 1470,
+        "teacher": 1162,
+        "lower": 162,
+        "beats_teacher": 0,
+        "matches_teacher": 0,
+        "improves_initial": 12,
+        "raw_worse_initial": 0
+      },
+      "latent_rank": {
+        "n": 21,
+        "valid": 14,
+        "deployed_cost": 873,
+        "initial": 876,
+        "teacher": 779,
+        "lower": 189,
+        "beats_teacher": 0,
+        "matches_teacher": 1,
+        "improves_initial": 2,
+        "raw_worse_initial": 3
+      },
+      "random": {
+        "n": 21,
+        "valid": 11,
+        "deployed_cost": 1282,
+        "initial": 1283,
+        "teacher": 1196,
+        "lower": 189,
+        "beats_teacher": 0,
+        "matches_teacher": 0,
+        "improves_initial": 1,
+        "raw_worse_initial": 4
+      },
+      "truncated": {
+        "n": 18,
+        "valid": 8,
+        "deployed_cost": 805,
+        "initial": 827,
+        "teacher": 691,
+        "lower": 162,
+        "beats_teacher": 0,
+        "matches_teacher": 0,
+        "improves_initial": 8,
+        "raw_worse_initial": 0
+      }
+    }
+  },
+  "grpo": {
+    "n": 96,
+    "valid": 90,
+    "deployed_cost": 4946,
+    "initial": 5252,
+    "teacher": 4449,
+    "lower": 864,
+    "beats_teacher": 0,
+    "matches_teacher": 3,
+    "improves_initial": 61,
+    "raw_worse_initial": 5,
+    "seconds": 297.5680138869993,
+    "by_dimension": {
+      "8": {
+        "n": 32,
+        "valid": 30,
+        "deployed_cost": 1280,
+        "initial": 1346,
+        "teacher": 1143,
+        "lower": 256,
+        "beats_teacher": 0,
+        "matches_teacher": 2,
+        "improves_initial": 18,
+        "raw_worse_initial": 2
+      },
+      "9": {
+        "n": 32,
+        "valid": 32,
+        "deployed_cost": 1599,
+        "initial": 1715,
+        "teacher": 1428,
+        "lower": 288,
+        "beats_teacher": 0,
+        "matches_teacher": 1,
+        "improves_initial": 24,
+        "raw_worse_initial": 1
+      },
+      "10": {
+        "n": 32,
+        "valid": 28,
+        "deployed_cost": 2067,
+        "initial": 2191,
+        "teacher": 1878,
+        "lower": 320,
+        "beats_teacher": 0,
+        "matches_teacher": 0,
+        "improves_initial": 19,
+        "raw_worse_initial": 2
+      }
+    },
+    "by_family": {
+      "cyclic": {
+        "n": 18,
+        "valid": 18,
+        "deployed_cost": 717,
+        "initial": 796,
+        "teacher": 621,
+        "lower": 162,
+        "beats_teacher": 0,
+        "matches_teacher": 0,
+        "improves_initial": 18,
+        "raw_worse_initial": 0
+      },
+      "field": {
+        "n": 18,
+        "valid": 16,
+        "deployed_cost": 1300,
+        "initial": 1470,
+        "teacher": 1162,
+        "lower": 162,
+        "beats_teacher": 0,
+        "matches_teacher": 0,
+        "improves_initial": 16,
+        "raw_worse_initial": 0
+      },
+      "latent_rank": {
+        "n": 21,
+        "valid": 21,
+        "deployed_cost": 870,
+        "initial": 876,
+        "teacher": 779,
+        "lower": 189,
+        "beats_teacher": 0,
+        "matches_teacher": 2,
+        "improves_initial": 4,
+        "raw_worse_initial": 1
+      },
+      "random": {
+        "n": 21,
+        "valid": 19,
+        "deployed_cost": 1273,
+        "initial": 1283,
+        "teacher": 1196,
+        "lower": 189,
+        "beats_teacher": 0,
+        "matches_teacher": 1,
+        "improves_initial": 8,
+        "raw_worse_initial": 4
+      },
+      "truncated": {
+        "n": 18,
+        "valid": 16,
+        "deployed_cost": 786,
+        "initial": 827,
+        "teacher": 691,
+        "lower": 162,
+        "beats_teacher": 0,
+        "matches_teacher": 0,
+        "improves_initial": 15,
+        "raw_worse_initial": 0
+      }
+    }
+  },
+  "sft_steps": 300,
+  "grpo_steps": 80
+}

@@ -1,0 +1,174 @@
+{
+  "n": 96,
+  "test_sha256": "78b541bc8935096a97dbed4ca319b6a71cf4cdd7f464cd2f07c7adc8ce166146",
+  "scope": "Retrospective audit on the already evaluated test set; not a new model run.",
+  "intrinsic": {
+    "teacher_steps": 317,
+    "encoded_teacher_steps": 317,
+    "complete_intrinsic_teacher": 96,
+    "same_teacher_cost": 96
+  },
+  "stages": {
+    "sft": {
+      "totals": {
+        "initial": 5252,
+        "deployed": 5048,
+        "teacher": 4449,
+        "prefix_safe": 5028,
+        "greedy_axis": 4898,
+        "model_axis_only": 4925,
+        "axis_trials": 582,
+        "greedy_beats_model": 40,
+        "greedy_matches_model": 48,
+        "greedy_loses_model": 8,
+        "prefix_improved_cases": 7,
+        "valid": 58,
+        "operations": 213,
+        "repeated_span_steps": 92,
+        "cost_unchanged_steps": 146,
+        "repeated_span_cases": 56
+      },
+      "by_family": {
+        "random": {
+          "initial": 1283,
+          "deployed": 1282,
+          "teacher": 1196,
+          "prefix_safe": 1280,
+          "greedy_axis": 1265,
+          "model_axis_only": 1268,
+          "axis_trials": 99
+        },
+        "latent_rank": {
+          "initial": 876,
+          "deployed": 873,
+          "teacher": 779,
+          "prefix_safe": 872,
+          "greedy_axis": 874,
+          "model_axis_only": 869,
+          "axis_trials": 69
+        },
+        "field": {
+          "initial": 1470,
+          "deployed": 1341,
+          "teacher": 1162,
+          "prefix_safe": 1340,
+          "greedy_axis": 1265,
+          "model_axis_only": 1288,
+          "axis_trials": 168
+        },
+        "cyclic": {
+          "initial": 796,
+          "deployed": 747,
+          "teacher": 621,
+          "prefix_safe": 732,
+          "greedy_axis": 715,
+          "model_axis_only": 718,
+          "axis_trials": 135
+        },
+        "truncated": {
+          "initial": 827,
+          "deployed": 805,
+          "teacher": 691,
+          "prefix_safe": 804,
+          "greedy_axis": 779,
+          "model_axis_only": 782,
+          "axis_trials": 111
+        }
+      },
+      "mask_counts": {
+        "1": 349,
+        "2": 292,
+        "4": 346,
+        "8": 336,
+        "16": 201,
+        "32": 117,
+        "64": 124,
+        "128": 73,
+        "256": 36,
+        "512": 11
+      },
+      "non_coordinate_mask_count": 0
+    },
+    "grpo": {
+      "totals": {
+        "valid": 90,
+        "operations": 306,
+        "repeated_span_steps": 61,
+        "cost_unchanged_steps": 210,
+        "repeated_span_cases": 52,
+        "initial": 5252,
+        "deployed": 4946,
+        "teacher": 4449,
+        "prefix_safe": 4918,
+        "greedy_axis": 4898,
+        "model_axis_only": 4921,
+        "axis_trials": 582,
+        "greedy_beats_model": 25,
+        "greedy_matches_model": 58,
+        "greedy_loses_model": 13,
+        "prefix_improved_cases": 9
+      },
+      "by_family": {
+        "random": {
+          "initial": 1283,
+          "deployed": 1273,
+          "teacher": 1196,
+          "prefix_safe": 1270,
+          "greedy_axis": 1265,
+          "model_axis_only": 1268,
+          "axis_trials": 99
+        },
+        "latent_rank": {
+          "initial": 876,
+          "deployed": 870,
+          "teacher": 779,
+          "prefix_safe": 869,
+          "greedy_axis": 874,
+          "model_axis_only": 869,
+          "axis_trials": 69
+        },
+        "field": {
+          "initial": 1470,
+          "deployed": 1300,
+          "teacher": 1162,
+          "prefix_safe": 1281,
+          "greedy_axis": 1265,
+          "model_axis_only": 1288,
+          "axis_trials": 168
+        },
+        "cyclic": {
+          "initial": 796,
+          "deployed": 717,
+          "teacher": 621,
+          "prefix_safe": 717,
+          "greedy_axis": 715,
+          "model_axis_only": 716,
+          "axis_trials": 135
+        },
+        "truncated": {
+          "initial": 827,
+          "deployed": 786,
+          "teacher": 691,
+          "prefix_safe": 781,
+          "greedy_axis": 779,
+          "model_axis_only": 780,
+          "axis_trials": 111
+        }
+      },
+      "mask_counts": {
+        "1": 332,
+        "2": 66,
+        "4": 33,
+        "8": 216,
+        "16": 81,
+        "32": 195,
+        "64": 82,
+        "128": 164,
+        "256": 7,
+        "512": 10
+      },
+      "non_coordinate_mask_count": 0
+    }
+  },
+  "seconds": 1.28193305100001
+}
