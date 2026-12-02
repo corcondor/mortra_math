@@ -1,0 +1,109 @@
+{
+  "config": {
+    "budget": 8192,
+    "reps": 3
+  },
+  "groups": {
+    "repeated_GF4": {
+      "n": 18,
+      "base": 324,
+      "normalized": 324,
+      "random": 324,
+      "guided": 324,
+      "portfolio": 324,
+      "improved": 0
+    },
+    "square_zero": {
+      "n": 18,
+      "base": 414,
+      "normalized": 414,
+      "random": 414,
+      "guided": 414,
+      "portfolio": 414,
+      "improved": 0
+    },
+    "mixed_local": {
+      "n": 18,
+      "base": 378,
+      "normalized": 378,
+      "random": 378,
+      "guided": 378,
+      "portfolio": 378,
+      "improved": 0
+    },
+    "matrix_blocks": {
+      "n": 18,
+      "base": 378,
+      "normalized": 378,
+      "random": 378,
+      "guided": 378,
+      "portfolio": 378,
+      "improved": 0
+    },
+    "alternating_blocks": {
+      "n": 18,
+      "base": 270,
+      "normalized": 270,
+      "random": 270,
+      "guided": 270,
+      "portfolio": 270,
+      "improved": 0
+    },
+    "monogenic": {
+      "n": 18,
+      "base": 792,
+      "normalized": 792,
+      "random": 792,
+      "guided": 792,
+      "portfolio": 792,
+      "improved": 0
+    },
+    "random": {
+      "n": 18,
+      "base": 2293,
+      "normalized": 2286,
+      "random": 2182,
+      "guided": 2190,
+      "portfolio": 2177,
+      "improved": 18
+    },
+    "field_holdout": {
+      "n": 21,
+      "base": 804,
+      "normalized": 804,
+      "random": 804,
+      "guided": 804,
+      "portfolio": 804,
+      "improved": 0
+    }
+  },
+  "seeds": {
+    "0": {
+      "random": 5560,
+      "guided": 5564,
+      "random_proposals": 466944,
+      "guided_proposals": 466944,
+      "random_steps": 466944,
+      "guided_steps": 58368
+    },
+    "1": {
+      "random": 5563,
+      "guided": 5572,
+      "random_proposals": 466944,
+      "guided_proposals": 466944,
+      "random_steps": 466944,
+      "guided_steps": 58368
+    },
+    "2": {
+      "random": 5562,
+      "guided": 5564,
+      "random_proposals": 466944,
+      "guided_proposals": 466944,
+      "random_steps": 466944,
+      "guided_steps": 58368
+    }
+  },
+  "certificates_verified": 1029,
+  "coefficients_verified": 1953714,
+  "seconds": 10.761538943000005
+}

@@ -1,0 +1,61 @@
+{
+  "groups": {
+    "v3:repeated_GF4": {
+      "n": 18,
+      "before": 324,
+      "after": 324,
+      "improved": 0,
+      "coefficients": 38016
+    },
+    "v3:square_zero": {
+      "n": 18,
+      "before": 414,
+      "after": 414,
+      "improved": 0,
+      "coefficients": 38016
+    },
+    "v3:mixed_local": {
+      "n": 18,
+      "before": 378,
+      "after": 378,
+      "improved": 0,
+      "coefficients": 38016
+    },
+    "v3:matrix_blocks": {
+      "n": 18,
+      "before": 378,
+      "after": 378,
+      "improved": 0,
+      "coefficients": 38016
+    },
+    "v3:alternating_blocks": {
+      "n": 18,
+      "before": 270,
+      "after": 270,
+      "improved": 0,
+      "coefficients": 16038
+    },
+    "v3:monogenic": {
+      "n": 18,
+      "before": 834,
+      "after": 792,
+      "improved": 12,
+      "coefficients": 38016
+    },
+    "v3:random": {
+      "n": 18,
+      "before": 2293,
+      "after": 2293,
+      "improved": 0,
+      "coefficients": 38016
+    },
+    "holdout:field_holdout": {
+      "n": 21,
+      "before": 864,
+      "after": 804,
+      "improved": 15,
+      "coefficients": 34968
+    }
+  },
+  "seconds": 1.5697988299999963
+}

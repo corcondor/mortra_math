@@ -1,0 +1,5 @@
+__pycache__/
+*.pyc
+
+theory_v5/flip_search
+theory_v5/bridge_search

@@ -1,0 +1,58 @@
+{
+  "repeated_GF4": {
+    "n": 18,
+    "baseline": 1016,
+    "new": 324,
+    "optimal": 18,
+    "improved": 18,
+    "local_alternating_rank5": 0
+  },
+  "square_zero": {
+    "n": 18,
+    "baseline": 414,
+    "new": 414,
+    "optimal": 18,
+    "improved": 0,
+    "local_alternating_rank5": 0
+  },
+  "mixed_local": {
+    "n": 18,
+    "baseline": 476,
+    "new": 378,
+    "optimal": 18,
+    "improved": 18,
+    "local_alternating_rank5": 0
+  },
+  "matrix_blocks": {
+    "n": 18,
+    "baseline": 885,
+    "new": 378,
+    "optimal": 18,
+    "improved": 18,
+    "local_alternating_rank5": 0
+  },
+  "alternating_blocks": {
+    "n": 18,
+    "baseline": 436,
+    "new": 270,
+    "optimal": 0,
+    "improved": 18,
+    "local_alternating_rank5": 54
+  },
+  "monogenic": {
+    "n": 18,
+    "baseline": 834,
+    "new": 834,
+    "optimal": 0,
+    "improved": 0,
+    "local_alternating_rank5": 0
+  },
+  "random": {
+    "n": 18,
+    "baseline": 2293,
+    "new": 2293,
+    "optimal": 0,
+    "improved": 0,
+    "local_alternating_rank5": 0
+  }
+}

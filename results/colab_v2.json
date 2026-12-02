@@ -1,0 +1,13 @@
+{
+  "run": "gpt_oss_colab_v2_20261202_133015",
+  "evaluation_cases": 96,
+  "sft_steps": 300,
+  "grpo_steps": 80,
+  "v1": 5934,
+  "sft": 5934,
+  "grpo": 5832,
+  "candidate_oracle": 5832,
+  "improved_vs_fixed": 14,
+  "worse_vs_fixed": 0,
+  "note": "Verified from the saved Colab summary, not independently rerun on GPU. Candidate oracle is not a global rank lower bound."
+}
