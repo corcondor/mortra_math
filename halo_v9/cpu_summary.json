@@ -1,0 +1,126 @@
+{
+  "scope": "CPU end-to-end rollout verification; no GPU training or Halo runtime executed",
+  "data_sha256": "11ce6cd5646ddd5894e3edb9ab4764754d0ae957182b46e2b676e1f6b731dd30",
+  "budget": 6,
+  "seeds": [
+    202612031,
+    202612032,
+    202612033
+  ],
+  "summary": {
+    "greedy": {
+      "mean_cost": 3940,
+      "mean_gain_pct": 24.390711955478796,
+      "mean_valid": 96,
+      "mean_seconds": 2.8272745306671063
+    },
+    "random": {
+      "mean_cost": 4102,
+      "mean_gain_pct": 21.281903665323355,
+      "mean_valid": 96,
+      "mean_seconds": 3.0827221290001794
+    }
+  },
+  "runs": {
+    "greedy": [
+      {
+        "seed": 202612031,
+        "n": 96,
+        "initial": 5211,
+        "cost": 3945,
+        "gain_pct": 24.29476108232585,
+        "valid": 96,
+        "improved": 96,
+        "beats_old_teacher": 95,
+        "matches_old_teacher": 1,
+        "steps": 557,
+        "calls": 570,
+        "generated_tokens": 0,
+        "seconds": 2.8743256480008768,
+        "exact_final_certificates": 96
+      },
+      {
+        "seed": 202612032,
+        "n": 96,
+        "initial": 5211,
+        "cost": 3938,
+        "gain_pct": 24.429092304739974,
+        "valid": 96,
+        "improved": 96,
+        "beats_old_teacher": 94,
+        "matches_old_teacher": 2,
+        "steps": 562,
+        "calls": 572,
+        "generated_tokens": 0,
+        "seconds": 2.7135394359997917,
+        "exact_final_certificates": 96
+      },
+      {
+        "seed": 202612033,
+        "n": 96,
+        "initial": 5211,
+        "cost": 3937,
+        "gain_pct": 24.44828247937056,
+        "valid": 96,
+        "improved": 96,
+        "beats_old_teacher": 94,
+        "matches_old_teacher": 2,
+        "steps": 560,
+        "calls": 571,
+        "generated_tokens": 0,
+        "seconds": 2.893958508000651,
+        "exact_final_certificates": 96
+      }
+    ],
+    "random": [
+      {
+        "seed": 202612031,
+        "n": 96,
+        "initial": 5211,
+        "cost": 4110,
+        "gain_pct": 21.128382268278642,
+        "valid": 96,
+        "improved": 96,
+        "beats_old_teacher": 90,
+        "matches_old_teacher": 4,
+        "steps": 563,
+        "calls": 572,
+        "generated_tokens": 0,
+        "seconds": 3.0410226950004926,
+        "exact_final_certificates": 96
+      },
+      {
+        "seed": 202612032,
+        "n": 96,
+        "initial": 5211,
+        "cost": 4100,
+        "gain_pct": 21.320284014584534,
+        "valid": 96,
+        "improved": 96,
+        "beats_old_teacher": 89,
+        "matches_old_teacher": 4,
+        "steps": 565,
+        "calls": 572,
+        "generated_tokens": 0,
+        "seconds": 3.031431573000418,
+        "exact_final_certificates": 96
+      },
+      {
+        "seed": 202612033,
+        "n": 96,
+        "initial": 5211,
+        "cost": 4096,
+        "gain_pct": 21.39704471310689,
+        "valid": 96,
+        "improved": 96,
+        "beats_old_teacher": 87,
+        "matches_old_teacher": 6,
+        "steps": 564,
+        "calls": 572,
+        "generated_tokens": 0,
+        "seconds": 3.175712118999627,
+        "exact_final_certificates": 96
+      }
+    ]
+  }
+}

@@ -1,0 +1,55 @@
+{
+  "scope": "CPU verified data preparation only; no model training",
+  "source_manifest": {
+    "problems": 480,
+    "dimensions": [
+      4,
+      5,
+      6,
+      7
+    ],
+    "seed": 202612030519,
+    "states": 1865,
+    "grpo_groups": 1865,
+    "valid_candidates": 11174,
+    "invalid_negative_controls": 1865,
+    "stop_targets": 415,
+    "aggregate_reductions": 2396,
+    "normalized_tensor_stream_sha256": "cf471b587150f173fc23605840dfbceec7a81016c993ea1760d7bbe34e8c2b54",
+    "seconds": 9.475440920999972,
+    "scope": "Verified teacher trajectories; no model training. One-step action space, not a finite prelisted macro. No old/fresh evaluation data used.",
+    "sha256": {
+      "sft.jsonl": "e252817fa8a45ce818b1c10d3197f4968539febd2f8e96d5478ab9e797b617f7",
+      "offline_grpo.jsonl": "18725393c87f6540e53a97c3d49484d1ade15f9421acd6b6dde7efa0af15094f"
+    }
+  },
+  "regraded": {
+    "raw_groups": 1865,
+    "unique_groups": 1859,
+    "valid": 11164,
+    "invalid": 1859,
+    "informative_groups": 1448,
+    "stop_supervised": 411,
+    "coefficient_comparisons": 2524477
+  },
+  "train_dims": [
+    4,
+    5,
+    6,
+    7
+  ],
+  "eval_dims": [
+    8,
+    9,
+    10
+  ],
+  "test_seed": 202612030527,
+  "test_n": 96,
+  "exact_tensor_overlap": 0,
+  "sha256": {
+    "sft.jsonl": "8786421a0a862f6608a012fd10ec611cebaae69c4261644ead6a77f4cda278c5",
+    "offline_grpo.jsonl": "298b7ba306da7952a800d2d49118209a978d98bab8dc3a3588564f9d04c9fb23",
+    "eval.jsonl": "11ce6cd5646ddd5894e3edb9ab4764754d0ae957182b46e2b676e1f6b731dd30"
+  },
+  "seconds": 12.150512729000184
+}
