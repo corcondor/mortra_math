@@ -1,0 +1,24 @@
+{
+  "shear": {
+    "cx": 486,
+    "ccx": 42,
+    "qubits": 36,
+    "depth": 242,
+    "coefficient_checks": 1728
+  },
+  "moving": {
+    "cx": 424,
+    "ccx": 42,
+    "qubits": 36,
+    "depth": 160,
+    "coefficient_checks": 1728
+  },
+  "config": {
+    "seed": 375,
+    "temperature": 0,
+    "lookahead": 0.05,
+    "fixed_order": false
+  },
+  "trials": 1024,
+  "seconds": 3.607676984999671
+}

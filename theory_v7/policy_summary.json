@@ -1,0 +1,33 @@
+{
+  "sets": {
+    "train": {
+      "n": 96,
+      "fixed": 9788,
+      "teacher": 9275,
+      "improved": 81,
+      "ccx": 1599,
+      "dims": [
+        4,
+        5,
+        6,
+        7,
+        8
+      ],
+      "verified_teacher_programs": 96
+    },
+    "test": {
+      "n": 24,
+      "fixed": 12276,
+      "teacher": 11832,
+      "improved": 19,
+      "ccx": 1008,
+      "dims": [
+        12
+      ],
+      "verified_teacher_programs": 24
+    }
+  },
+  "trials": 16,
+  "seconds": 2.0225547879999795,
+  "scope": "Deterministic search teacher, no trained-model evaluation; QCC held out by dimension, not independent tensor orbit."
+}

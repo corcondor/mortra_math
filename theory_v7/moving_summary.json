@@ -1,0 +1,336 @@
+{
+  "rows": [
+    {
+      "case": 0,
+      "shear": {
+        "cx": 486,
+        "ccx": 42,
+        "qubits": 36,
+        "depth": 242,
+        "coefficient_checks": 1728
+      },
+      "moving": {
+        "cx": 431,
+        "ccx": 42,
+        "qubits": 36,
+        "depth": 156,
+        "coefficient_checks": 1728
+      },
+      "config": {
+        "seed": 1,
+        "temperature": 1,
+        "lookahead": 0.005,
+        "fixed_order": false
+      },
+      "trials": 64,
+      "seconds": 0.33829010199997356
+    },
+    {
+      "case": 1,
+      "shear": {
+        "cx": 590,
+        "ccx": 42,
+        "qubits": 36,
+        "depth": 284,
+        "coefficient_checks": 1728
+      },
+      "moving": {
+        "cx": 519,
+        "ccx": 42,
+        "qubits": 36,
+        "depth": 198,
+        "coefficient_checks": 1728
+      },
+      "config": {
+        "seed": 10010,
+        "temperature": 0,
+        "lookahead": 0.15,
+        "fixed_order": false
+      },
+      "trials": 64,
+      "seconds": 0.3509732430002259
+    },
+    {
+      "case": 2,
+      "shear": {
+        "cx": 582,
+        "ccx": 42,
+        "qubits": 36,
+        "depth": 294,
+        "coefficient_checks": 1728
+      },
+      "moving": {
+        "cx": 485,
+        "ccx": 42,
+        "qubits": 36,
+        "depth": 178,
+        "coefficient_checks": 1728
+      },
+      "config": {
+        "seed": 20040,
+        "temperature": 0,
+        "lookahead": 0.15,
+        "fixed_order": false
+      },
+      "trials": 64,
+      "seconds": 0.3614141039997776
+    },
+    {
+      "case": 3,
+      "shear": {
+        "cx": 586,
+        "ccx": 42,
+        "qubits": 36,
+        "depth": 283,
+        "coefficient_checks": 1728
+      },
+      "moving": {
+        "cx": 507,
+        "ccx": 42,
+        "qubits": 36,
+        "depth": 178,
+        "coefficient_checks": 1728
+      },
+      "config": {
+        "seed": 30051,
+        "temperature": 1,
+        "lookahead": 0.05,
+        "fixed_order": false
+      },
+      "trials": 64,
+      "seconds": 0.34652501799973834
+    },
+    {
+      "case": 4,
+      "shear": {
+        "cx": 574,
+        "ccx": 42,
+        "qubits": 36,
+        "depth": 294,
+        "coefficient_checks": 1728
+      },
+      "moving": {
+        "cx": 500,
+        "ccx": 42,
+        "qubits": 36,
+        "depth": 175,
+        "coefficient_checks": 1728
+      },
+      "config": {
+        "seed": 40046,
+        "temperature": 1,
+        "lookahead": 0.15,
+        "fixed_order": false
+      },
+      "trials": 64,
+      "seconds": 0.35156165600028544
+    },
+    {
+      "case": 5,
+      "shear": {
+        "cx": 612,
+        "ccx": 42,
+        "qubits": 36,
+        "depth": 294,
+        "coefficient_checks": 1728
+      },
+      "moving": {
+        "cx": 479,
+        "ccx": 42,
+        "qubits": 36,
+        "depth": 173,
+        "coefficient_checks": 1728
+      },
+      "config": {
+        "seed": 50016,
+        "temperature": 1,
+        "lookahead": 0.15,
+        "fixed_order": false
+      },
+      "trials": 64,
+      "seconds": 0.3519853189995956
+    },
+    {
+      "case": 6,
+      "shear": {
+        "cx": 600,
+        "ccx": 42,
+        "qubits": 36,
+        "depth": 303,
+        "coefficient_checks": 1728
+      },
+      "moving": {
+        "cx": 509,
+        "ccx": 42,
+        "qubits": 36,
+        "depth": 182,
+        "coefficient_checks": 1728
+      },
+      "config": {
+        "seed": 60010,
+        "temperature": 0,
+        "lookahead": 0.15,
+        "fixed_order": false
+      },
+      "trials": 64,
+      "seconds": 0.3569140869999501
+    },
+    {
+      "case": 7,
+      "shear": {
+        "cx": 572,
+        "ccx": 42,
+        "qubits": 36,
+        "depth": 288,
+        "coefficient_checks": 1728
+      },
+      "moving": {
+        "cx": 492,
+        "ccx": 42,
+        "qubits": 36,
+        "depth": 177,
+        "coefficient_checks": 1728
+      },
+      "config": {
+        "seed": 70005,
+        "temperature": 0,
+        "lookahead": 0.5,
+        "fixed_order": false
+      },
+      "trials": 64,
+      "seconds": 0.37193174399999407
+    },
+    {
+      "case": 8,
+      "shear": {
+        "cx": 600,
+        "ccx": 42,
+        "qubits": 36,
+        "depth": 303,
+        "coefficient_checks": 1728
+      },
+      "moving": {
+        "cx": 520,
+        "ccx": 42,
+        "qubits": 36,
+        "depth": 200,
+        "coefficient_checks": 1728
+      },
+      "config": {
+        "seed": 80055,
+        "temperature": 0,
+        "lookahead": 0.005,
+        "fixed_order": false
+      },
+      "trials": 64,
+      "seconds": 0.36949039099999936
+    },
+    {
+      "case": 9,
+      "shear": {
+        "cx": 586,
+        "ccx": 42,
+        "qubits": 36,
+        "depth": 292,
+        "coefficient_checks": 1728
+      },
+      "moving": {
+        "cx": 492,
+        "ccx": 42,
+        "qubits": 36,
+        "depth": 156,
+        "coefficient_checks": 1728
+      },
+      "config": {
+        "seed": 90046,
+        "temperature": 1,
+        "lookahead": 0.15,
+        "fixed_order": false
+      },
+      "trials": 64,
+      "seconds": 0.37172950900003343
+    },
+    {
+      "case": 10,
+      "shear": {
+        "cx": 564,
+        "ccx": 42,
+        "qubits": 36,
+        "depth": 285,
+        "coefficient_checks": 1728
+      },
+      "moving": {
+        "cx": 494,
+        "ccx": 42,
+        "qubits": 36,
+        "depth": 170,
+        "coefficient_checks": 1728
+      },
+      "config": {
+        "seed": 100052,
+        "temperature": 2,
+        "lookahead": 0.15,
+        "fixed_order": false
+      },
+      "trials": 64,
+      "seconds": 0.3610688509997999
+    },
+    {
+      "case": 11,
+      "shear": {
+        "cx": 584,
+        "ccx": 42,
+        "qubits": 36,
+        "depth": 281,
+        "coefficient_checks": 1728
+      },
+      "moving": {
+        "cx": 509,
+        "ccx": 42,
+        "qubits": 36,
+        "depth": 197,
+        "coefficient_checks": 1728
+      },
+      "config": {
+        "seed": 110015,
+        "temperature": 0,
+        "lookahead": 0.05,
+        "fixed_order": false
+      },
+      "trials": 64,
+      "seconds": 0.3693822599998384
+    },
+    {
+      "case": 12,
+      "shear": {
+        "cx": 608,
+        "ccx": 42,
+        "qubits": 36,
+        "depth": 295,
+        "coefficient_checks": 1728
+      },
+      "moving": {
+        "cx": 485,
+        "ccx": 42,
+        "qubits": 36,
+        "depth": 183,
+        "coefficient_checks": 1728
+      },
+      "config": {
+        "seed": 120015,
+        "temperature": 0,
+        "lookahead": 0.05,
+        "fixed_order": false
+      },
+      "trials": 64,
+      "seconds": 0.3770352350002213
+    }
+  ],
+  "n": 13,
+  "cx_shear": 7544,
+  "cx_moving": 6422,
+  "ccx": 546,
+  "trials": 832,
+  "coefficients_checked": 1482624,
+  "seconds": 4.687680824999916
+}

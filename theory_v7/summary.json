@@ -1,0 +1,313 @@
+{
+  "source": "https://github.com/corcondor/gvqcc/blob/436e90528fa12c7bc86eccbe5b0201429904b1d1/research/q36c_27stage_quotient/quotient_audit.py",
+  "rows": [
+    {
+      "case": 0,
+      "independent": 1196,
+      "source_order_dp": 670,
+      "nearest_neighbor_dp": 514,
+      "joint": 486,
+      "restarts": 24,
+      "baseline": {
+        "cx": 1196,
+        "ccx": 42,
+        "qubits": 36,
+        "depth": 495,
+        "coefficient_checks": 1728
+      },
+      "optimized": {
+        "cx": 486,
+        "ccx": 42,
+        "qubits": 36,
+        "depth": 242,
+        "coefficient_checks": 1728
+      },
+      "seconds": 0.13869729299995015
+    },
+    {
+      "case": 1,
+      "independent": 1268,
+      "source_order_dp": 812,
+      "nearest_neighbor_dp": 600,
+      "joint": 590,
+      "restarts": 24,
+      "baseline": {
+        "cx": 1268,
+        "ccx": 42,
+        "qubits": 36,
+        "depth": 543,
+        "coefficient_checks": 1728
+      },
+      "optimized": {
+        "cx": 590,
+        "ccx": 42,
+        "qubits": 36,
+        "depth": 284,
+        "coefficient_checks": 1728
+      },
+      "seconds": 0.12926730299977862
+    },
+    {
+      "case": 2,
+      "independent": 1208,
+      "source_order_dp": 800,
+      "nearest_neighbor_dp": 622,
+      "joint": 582,
+      "restarts": 24,
+      "baseline": {
+        "cx": 1208,
+        "ccx": 42,
+        "qubits": 36,
+        "depth": 523,
+        "coefficient_checks": 1728
+      },
+      "optimized": {
+        "cx": 582,
+        "ccx": 42,
+        "qubits": 36,
+        "depth": 294,
+        "coefficient_checks": 1728
+      },
+      "seconds": 0.12566225799992026
+    },
+    {
+      "case": 3,
+      "independent": 1240,
+      "source_order_dp": 814,
+      "nearest_neighbor_dp": 608,
+      "joint": 586,
+      "restarts": 24,
+      "baseline": {
+        "cx": 1240,
+        "ccx": 42,
+        "qubits": 36,
+        "depth": 519,
+        "coefficient_checks": 1728
+      },
+      "optimized": {
+        "cx": 586,
+        "ccx": 42,
+        "qubits": 36,
+        "depth": 283,
+        "coefficient_checks": 1728
+      },
+      "seconds": 0.12844380900014585
+    },
+    {
+      "case": 4,
+      "independent": 1236,
+      "source_order_dp": 786,
+      "nearest_neighbor_dp": 612,
+      "joint": 574,
+      "restarts": 24,
+      "baseline": {
+        "cx": 1236,
+        "ccx": 42,
+        "qubits": 36,
+        "depth": 539,
+        "coefficient_checks": 1728
+      },
+      "optimized": {
+        "cx": 574,
+        "ccx": 42,
+        "qubits": 36,
+        "depth": 294,
+        "coefficient_checks": 1728
+      },
+      "seconds": 0.12640504899991356
+    },
+    {
+      "case": 5,
+      "independent": 1220,
+      "source_order_dp": 798,
+      "nearest_neighbor_dp": 626,
+      "joint": 612,
+      "restarts": 24,
+      "baseline": {
+        "cx": 1220,
+        "ccx": 42,
+        "qubits": 36,
+        "depth": 533,
+        "coefficient_checks": 1728
+      },
+      "optimized": {
+        "cx": 612,
+        "ccx": 42,
+        "qubits": 36,
+        "depth": 294,
+        "coefficient_checks": 1728
+      },
+      "seconds": 0.12803049800004374
+    },
+    {
+      "case": 6,
+      "independent": 1292,
+      "source_order_dp": 830,
+      "nearest_neighbor_dp": 630,
+      "joint": 600,
+      "restarts": 24,
+      "baseline": {
+        "cx": 1292,
+        "ccx": 42,
+        "qubits": 36,
+        "depth": 550,
+        "coefficient_checks": 1728
+      },
+      "optimized": {
+        "cx": 600,
+        "ccx": 42,
+        "qubits": 36,
+        "depth": 303,
+        "coefficient_checks": 1728
+      },
+      "seconds": 0.14566062999983842
+    },
+    {
+      "case": 7,
+      "independent": 1240,
+      "source_order_dp": 794,
+      "nearest_neighbor_dp": 578,
+      "joint": 572,
+      "restarts": 24,
+      "baseline": {
+        "cx": 1240,
+        "ccx": 42,
+        "qubits": 36,
+        "depth": 550,
+        "coefficient_checks": 1728
+      },
+      "optimized": {
+        "cx": 572,
+        "ccx": 42,
+        "qubits": 36,
+        "depth": 288,
+        "coefficient_checks": 1728
+      },
+      "seconds": 0.13206264900009046
+    },
+    {
+      "case": 8,
+      "independent": 1264,
+      "source_order_dp": 830,
+      "nearest_neighbor_dp": 612,
+      "joint": 600,
+      "restarts": 24,
+      "baseline": {
+        "cx": 1264,
+        "ccx": 42,
+        "qubits": 36,
+        "depth": 548,
+        "coefficient_checks": 1728
+      },
+      "optimized": {
+        "cx": 600,
+        "ccx": 42,
+        "qubits": 36,
+        "depth": 303,
+        "coefficient_checks": 1728
+      },
+      "seconds": 0.13417312499996115
+    },
+    {
+      "case": 9,
+      "independent": 1264,
+      "source_order_dp": 820,
+      "nearest_neighbor_dp": 608,
+      "joint": 586,
+      "restarts": 24,
+      "baseline": {
+        "cx": 1264,
+        "ccx": 42,
+        "qubits": 36,
+        "depth": 540,
+        "coefficient_checks": 1728
+      },
+      "optimized": {
+        "cx": 586,
+        "ccx": 42,
+        "qubits": 36,
+        "depth": 292,
+        "coefficient_checks": 1728
+      },
+      "seconds": 0.13495293500000116
+    },
+    {
+      "case": 10,
+      "independent": 1228,
+      "source_order_dp": 794,
+      "nearest_neighbor_dp": 606,
+      "joint": 564,
+      "restarts": 24,
+      "baseline": {
+        "cx": 1228,
+        "ccx": 42,
+        "qubits": 36,
+        "depth": 551,
+        "coefficient_checks": 1728
+      },
+      "optimized": {
+        "cx": 564,
+        "ccx": 42,
+        "qubits": 36,
+        "depth": 285,
+        "coefficient_checks": 1728
+      },
+      "seconds": 0.1282694809997338
+    },
+    {
+      "case": 11,
+      "independent": 1304,
+      "source_order_dp": 844,
+      "nearest_neighbor_dp": 618,
+      "joint": 584,
+      "restarts": 24,
+      "baseline": {
+        "cx": 1304,
+        "ccx": 42,
+        "qubits": 36,
+        "depth": 549,
+        "coefficient_checks": 1728
+      },
+      "optimized": {
+        "cx": 584,
+        "ccx": 42,
+        "qubits": 36,
+        "depth": 281,
+        "coefficient_checks": 1728
+      },
+      "seconds": 0.13280140999995638
+    },
+    {
+      "case": 12,
+      "independent": 1316,
+      "source_order_dp": 806,
+      "nearest_neighbor_dp": 646,
+      "joint": 608,
+      "restarts": 24,
+      "baseline": {
+        "cx": 1316,
+        "ccx": 42,
+        "qubits": 36,
+        "depth": 550,
+        "coefficient_checks": 1728
+      },
+      "optimized": {
+        "cx": 608,
+        "ccx": 42,
+        "qubits": 36,
+        "depth": 295,
+        "coefficient_checks": 1728
+      },
+      "seconds": 0.13453989599975102
+    }
+  ],
+  "n": 13,
+  "cx_before": 16276,
+  "cx_after": 7544,
+  "ccx_before": 546,
+  "ccx_after": 546,
+  "source_order_dp": 10398,
+  "nearest_neighbor_dp": 7880,
+  "coefficient_checks": 44928,
+  "seconds": 1.7282531020000533
+}

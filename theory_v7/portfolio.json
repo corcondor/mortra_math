@@ -1,0 +1,213 @@
+[
+  {
+    "name": "physical",
+    "shear": {
+      "cx": 486,
+      "ccx": 42,
+      "qubits": 36,
+      "depth": 242,
+      "coefficient_checks": 1728
+    },
+    "moving": {
+      "cx": 431,
+      "ccx": 42,
+      "qubits": 36,
+      "depth": 156,
+      "coefficient_checks": 1728
+    },
+    "config": {
+      "seed": 1,
+      "temperature": 1,
+      "lookahead": 0.005,
+      "fixed_order": false
+    },
+    "trials": 64
+  },
+  {
+    "name": "karatsuba",
+    "shear": {
+      "cx": 378,
+      "ccx": 54,
+      "qubits": 36,
+      "depth": 248,
+      "coefficient_checks": 1728
+    },
+    "moving": {
+      "cx": 378,
+      "ccx": 54,
+      "qubits": 36,
+      "depth": 248,
+      "coefficient_checks": 1728
+    },
+    "config": null,
+    "trials": 64
+  },
+  {
+    "name": "auxiliary_crt",
+    "shear": {
+      "cx": 576,
+      "ccx": 46,
+      "qubits": 36,
+      "depth": 283,
+      "coefficient_checks": 1728
+    },
+    "moving": {
+      "cx": 503,
+      "ccx": 46,
+      "qubits": 36,
+      "depth": 188,
+      "coefficient_checks": 1728
+    },
+    "config": {
+      "seed": 45,
+      "temperature": 0,
+      "lookahead": 0.05,
+      "fixed_order": false
+    },
+    "trials": 64
+  },
+  {
+    "name": "tower_d3_infFalse",
+    "shear": {
+      "cx": 512,
+      "ccx": 42,
+      "qubits": 36,
+      "depth": 256,
+      "coefficient_checks": 1728
+    },
+    "moving": {
+      "cx": 433,
+      "ccx": 42,
+      "qubits": 36,
+      "depth": 169,
+      "coefficient_checks": 1728
+    },
+    "config": {
+      "seed": 55,
+      "temperature": 0,
+      "lookahead": 0.005,
+      "fixed_order": false
+    },
+    "trials": 64
+  },
+  {
+    "name": "tower_d3_infTrue",
+    "shear": {
+      "cx": 514,
+      "ccx": 42,
+      "qubits": 36,
+      "depth": 246,
+      "coefficient_checks": 1728
+    },
+    "moving": {
+      "cx": 453,
+      "ccx": 42,
+      "qubits": 36,
+      "depth": 147,
+      "coefficient_checks": 1728
+    },
+    "config": {
+      "seed": 45,
+      "temperature": 0,
+      "lookahead": 0.05,
+      "fixed_order": false
+    },
+    "trials": 64
+  },
+  {
+    "name": "tower_d4_infFalse",
+    "shear": {
+      "cx": 550,
+      "ccx": 45,
+      "qubits": 36,
+      "depth": 267,
+      "coefficient_checks": 1728
+    },
+    "moving": {
+      "cx": 478,
+      "ccx": 45,
+      "qubits": 36,
+      "depth": 165,
+      "coefficient_checks": 1728
+    },
+    "config": {
+      "seed": 45,
+      "temperature": 0,
+      "lookahead": 0.05,
+      "fixed_order": false
+    },
+    "trials": 64
+  },
+  {
+    "name": "tower_d4_infTrue",
+    "shear": {
+      "cx": 530,
+      "ccx": 45,
+      "qubits": 36,
+      "depth": 272,
+      "coefficient_checks": 1728
+    },
+    "moving": {
+      "cx": 482,
+      "ccx": 45,
+      "qubits": 36,
+      "depth": 185,
+      "coefficient_checks": 1728
+    },
+    "config": {
+      "seed": 20,
+      "temperature": 0,
+      "lookahead": 0.02,
+      "fixed_order": false
+    },
+    "trials": 64
+  },
+  {
+    "name": "tower_d6_infFalse",
+    "shear": {
+      "cx": 528,
+      "ccx": 45,
+      "qubits": 36,
+      "depth": 274,
+      "coefficient_checks": 1728
+    },
+    "moving": {
+      "cx": 506,
+      "ccx": 45,
+      "qubits": 36,
+      "depth": 188,
+      "coefficient_checks": 1728
+    },
+    "config": {
+      "seed": 20,
+      "temperature": 0,
+      "lookahead": 0.02,
+      "fixed_order": false
+    },
+    "trials": 64
+  },
+  {
+    "name": "tower_d6_infTrue",
+    "shear": {
+      "cx": 550,
+      "ccx": 45,
+      "qubits": 36,
+      "depth": 278,
+      "coefficient_checks": 1728
+    },
+    "moving": {
+      "cx": 485,
+      "ccx": 45,
+      "qubits": 36,
+      "depth": 169,
+      "coefficient_checks": 1728
+    },
+    "config": {
+      "seed": 20,
+      "temperature": 0,
+      "lookahead": 0.02,
+      "fixed_order": false
+    },
+    "trials": 64
+  }
+]
