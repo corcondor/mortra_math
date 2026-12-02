@@ -1,0 +1,37 @@
+{
+  "tested_commit": "d99e9e2d378734087f1a6fbfeda59931b2a7001f",
+  "run_id": 46963767451,
+  "run_url": "https://github.com/corcondor/mortra_math/actions/runs/46963767451",
+  "lean": {
+    "version": "4.35.0",
+    "job_id": 143758814651,
+    "conclusion": "success",
+    "general_identity_and_kernel_characterization": true,
+    "representative_certificates": 31,
+    "collect_axioms": [],
+    "kernelSpan_axioms": [
+      "propext",
+      "Quot.sound"
+    ],
+    "witnessInKernel_axioms": [],
+    "artifact_id": 15650375743,
+    "artifact_digest": "sha256:4dde215129d8eae99f5b007bdf3faa916924c981f63561de8a88c81b06995f72"
+  },
+  "kickmix": {
+    "version": "1.0.0",
+    "job_id": 143758815175,
+    "conclusion": "success",
+    "cases": 325,
+    "circuits": 650,
+    "native_shots": 718808,
+    "errors": 0,
+    "width_max": 36,
+    "teacher_ccx": 14704,
+    "new_ccx": 13846,
+    "teacher_cx": 235786,
+    "new_cx": 242626,
+    "artifact_id": 15650336652,
+    "artifact_digest": "sha256:164475b5a1311244fe482a00d15402107363c6029801a860c50e1de3f2aca4d4"
+  },
+  "scope": "General algebraic proof, representative concrete certificates, standalone accumulators. Not a full GVQCC KMB, official paid score, or new GPU LLM result."
+}
