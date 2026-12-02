@@ -1,0 +1,45 @@
+name: MORTRA V9 exact Lean and native KickMix
+on:
+  push:
+    branches: ['research/mortra-v9-rank-drop-20261203']
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  lean:
+    runs-on: ubuntu-latest
+    timeout-minutes: 12
+    steps:
+      - uses: actions/checkout@v4
+      - name: Lean 4.35.0
+        shell: bash
+        run: |
+          set -euo pipefail
+          curl -fsSL https://raw.githubusercontent.com/leanprover/elan/master/elan-init.sh | sh -s -- -y --default-toolchain leanprover/lean4:v4.35.0
+          "$HOME/.elan/bin/lean" --version
+          "$HOME/.elan/bin/lean" -DwarningAsError=true theory_v9/RankDrop.lean | tee lean-general.log
+          "$HOME/.elan/bin/lean" -DwarningAsError=true theory_v9/FiniteCertificates.lean | tee lean-finite.log
+          ! grep -E 'sorryAx|Lean.ofReduceBool|error:' lean-general.log lean-finite.log
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: lean-v9-receipt
+          path: lean-*.log
+  kickmix:
+    runs-on: ubuntu-latest
+    timeout-minutes: 12
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - name: Install native KickMix 1.0.0
+        run: python -m pip install 'kickmix==1.0.0' numpy
+      - name: Replay certified circuits
+        run: |
+          python theory_v9/circuit_check.py theory_v9/replay.json theory_v9/fresh_results.json theory_v9/qcc_result.json --native --shots 1024 --out native-v9.json
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: native-kickmix-v9-receipt
+          path: native-v9.json
