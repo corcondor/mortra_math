@@ -1,0 +1,83 @@
+{
+  "multislice": {
+    "seed": 202612041201,
+    "trials": 1500,
+    "stats": {
+      "direct_pairs": 109545,
+      "multi_slice_count_checks": 1500,
+      "affine_systems": 5789,
+      "witnesses": 20680,
+      "m_2": 300,
+      "maximal_set_checks": 3844,
+      "subset_checks": 12426,
+      "m_3": 480,
+      "m_4": 240,
+      "m_5": 240,
+      "m_6": 240
+    },
+    "six_slice_identity_witnesses": 120,
+    "seconds": 1.5483594820000235,
+    "mismatches": 0
+  },
+  "quotient_bfs": {
+    "initial": [
+      42,
+      432
+    ],
+    "best": [
+      42,
+      388
+    ],
+    "expanded": 32,
+    "unique_states": 1306,
+    "max_depth": 2,
+    "verified_edges": 2304,
+    "verified_new_circuits": 1305,
+    "quotient_reductions": 131040,
+    "exchange_tests": 790848,
+    "seconds": 10.197939870000027
+  },
+  "quotient_cx_priority": {
+    "initial": [
+      42,
+      432
+    ],
+    "best": [
+      42,
+      388
+    ],
+    "expanded": 64,
+    "unique_states": 2688,
+    "max_depth": 14,
+    "best_depth": 1,
+    "verified_edges": 4608,
+    "verified_new_circuits": 2687,
+    "quotient_reductions": 262080,
+    "exchange_tests": 1581696,
+    "seconds": 18.123596112000087
+  },
+  "best_exchange": {
+    "removed": [
+      731,
+      1488,
+      1803
+    ],
+    "inserted": [
+      888,
+      1431,
+      1775
+    ]
+  },
+  "paired_synthesis": {
+    "restarts_each": 257,
+    "original": {
+      "best_cx": 432,
+      "randomized_mean_cx": 487.234375
+    },
+    "quotient": {
+      "best_cx": 388,
+      "randomized_mean_cx": 488.83984375
+    }
+  },
+  "scope": "CPU local runs; no new model training, Lean, KickMix, full DQI paid or submission. GitHub versions import V11 env rather than standalone local copy; no CI run."
+}
