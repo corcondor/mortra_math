@@ -1,0 +1,132 @@
+{
+  "initial": 4267,
+  "train": {
+    "n": 96,
+    "seed": 202612041101,
+    "sha256": "20838b399ecf6b106537774fd529baa345f089b619e71ac5f92a1cf70973621e",
+    "samples": 2629,
+    "features": 49,
+    "positive_future": 2310,
+    "train_mae": 0.4784049821576298,
+    "proposal_slots": 125040
+  },
+  "test": {
+    "n": 96,
+    "seed": 202612041109,
+    "sha256": "90c3d1a3564a0c0e575843f181290387171f7fa206601f455d453528db3fb7cd",
+    "exact_chart_tensor_overlap": 0
+  },
+  "seeds": [
+    202612041131,
+    202612041132,
+    202612041133
+  ],
+  "slots_per_seed": 9216,
+  "results": {
+    "greedy": {
+      "costs": [
+        2798,
+        2800,
+        2812
+      ],
+      "cx_mean": 20176.666666666668,
+      "seconds": [
+        3.454,
+        2.989,
+        3.35
+      ],
+      "paired": [
+        23,
+        231,
+        34
+      ]
+    },
+    "teacher": {
+      "costs": [
+        2803,
+        2796,
+        2801
+      ],
+      "cx_mean": 20027,
+      "seconds": [
+        3.244,
+        3.095,
+        3.042
+      ],
+      "paired": [
+        0,
+        288,
+        0
+      ]
+    },
+    "analytic_beam": {
+      "costs": [
+        2760,
+        2743,
+        2762
+      ],
+      "cx_mean": 19864.333333333332,
+      "seconds": [
+        60.895,
+        40.868,
+        59.666
+      ],
+      "paired": [
+        65,
+        211,
+        12
+      ]
+    },
+    "learned": {
+      "costs": [
+        2778,
+        2752,
+        2806
+      ],
+      "cx_mean": 19630.666666666668,
+      "seconds": [
+        72.737,
+        45.857,
+        72.984
+      ],
+      "paired": [
+        65,
+        192,
+        31
+      ]
+    },
+    "learned_beam": {
+      "costs": [
+        2777,
+        2753,
+        2807
+      ],
+      "cx_mean": 19628,
+      "seconds": [
+        79.957,
+        45.598,
+        79.838
+      ],
+      "paired": [
+        65,
+        192,
+        31
+      ]
+    }
+  },
+  "total_circuits": 1440,
+  "total_coefficient_checks": 54217676,
+  "fast_equivalence": {
+    "states": 1113,
+    "pairs": 780923,
+    "old_seconds": 19.121566787000006,
+    "new_seconds": 12.023962378000078,
+    "speedup": 1.5902883081193122,
+    "mismatches": 0
+  },
+  "limitations": [
+    "Raw proposal slot equality, not compute or runtime equality; feature scans add substantial overhead.",
+    "One trained CPU value regressor evaluated on 3 search seeds, not 3 model fits.",
+    "No GPU/API/Halo-native/Lean/KickMix run or competition submission."
+  ]
+}
