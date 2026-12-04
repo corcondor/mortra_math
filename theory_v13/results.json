@@ -1,0 +1,366 @@
+{
+  "scope": "CPU synthetic compositional search; no LLM/GRPO training, no DQI splice or paid claim.",
+  "seeds": [
+    202612041331,
+    202612041332,
+    202612041333
+  ],
+  "templates": {
+    "classical": 27,
+    "strassen": 36,
+    "total": 63
+  },
+  "train": {
+    "seed": 202612041307,
+    "rows": 96,
+    "samples": 3072,
+    "features": 19,
+    "positive": 2766,
+    "checks": 165019,
+    "mean_target": 3.3424479166666665,
+    "train_mae": 0.8459518598831336
+  },
+  "first": {
+    "test_seed": 202612041319,
+    "initial": 2968,
+    "test_sha256": "3808e98ecc034dfda734388f28bc9087d3d067b336443e0fa20fdc584b161bb7",
+    "costs": {
+      "single_ablation": [
+        2497,
+        2500,
+        2502
+      ],
+      "single_full": [
+        2437,
+        2450,
+        2429
+      ],
+      "greedy": [
+        2428,
+        2432,
+        2442
+      ],
+      "beam": [
+        2423,
+        2415,
+        2440
+      ],
+      "walk": [
+        2421,
+        2415,
+        2438
+      ],
+      "learned": [
+        2420,
+        2406,
+        2428
+      ],
+      "greedy_double": [
+        2354,
+        2354,
+        2363
+      ]
+    },
+    "learned_mean_seconds": 1.4852,
+    "greedy_double_mean_seconds": 1.4292
+  },
+  "fresh": {
+    "test_seed": 202612041907,
+    "initial": 2980,
+    "sha256": "f775e8ec690e6b6e3d2cb63201507f8339c3ea6d97a34e666949c4440e9f1e9e",
+    "costs": {
+      "random_greedy": [
+        2425,
+        2413,
+        2425
+      ],
+      "random_beam": [
+        2407,
+        2410,
+        2417
+      ],
+      "random_learned": [
+        2397,
+        2404,
+        2422
+      ],
+      "guided_greedy": [
+        2315,
+        2333,
+        2310
+      ],
+      "guided_beam": [
+        2316,
+        2322,
+        2311
+      ],
+      "guided_learned": [
+        2304,
+        2313,
+        2305
+      ],
+      "double_random": [
+        2346,
+        2333,
+        2329
+      ]
+    },
+    "mean_search_seconds": {
+      "random_greedy": 0.7365831576676101,
+      "random_beam": 0.6897816576679361,
+      "random_learned": 1.5657564736655634,
+      "guided_greedy": 0.7024566899992047,
+      "guided_beam": 0.696664091999537,
+      "guided_learned": 1.5492980066677167,
+      "double_random": 1.4083649093354325
+    },
+    "preprocessing_seconds_total_three_seeds": {
+      "random_greedy": 1.0501507259950813,
+      "random_beam": 0.33962291099851427,
+      "random_learned": 0.253409551002278,
+      "guided_greedy": 0.8640989660025298,
+      "guided_beam": 0.8201886989959348,
+      "guided_learned": 0.6408439159986301,
+      "double_random": 0.2598896780104951
+    },
+    "interaction": {
+      "checks": 3840,
+      "negative": 353,
+      "positive": 328,
+      "max_abs_interaction": 10,
+      "max_shared_keys": 11,
+      "mismatches": 0
+    }
+  },
+  "trap": {
+    "seed": 202612041701,
+    "blocks": [
+      [
+        [
+          21,
+          50,
+          4,
+          2
+        ],
+        [
+          34,
+          32,
+          32,
+          48
+        ],
+        [
+          16,
+          34,
+          2,
+          34
+        ]
+      ],
+      [
+        [
+          50,
+          21,
+          48,
+          17
+        ],
+        [
+          16,
+          32,
+          2,
+          34
+        ],
+        [
+          4,
+          1,
+          36,
+          8
+        ]
+      ],
+      [
+        [
+          33,
+          48,
+          6,
+          2
+        ],
+        [
+          2,
+          34,
+          18,
+          2
+        ],
+        [
+          17,
+          20,
+          4,
+          16
+        ]
+      ],
+      [
+        [
+          39,
+          50,
+          6,
+          2
+        ],
+        [
+          2,
+          34,
+          18,
+          2
+        ],
+        [
+          17,
+          2,
+          16,
+          2
+        ]
+      ]
+    ],
+    "state": [
+      52,
+      39,
+      0,
+      0
+    ],
+    "new_state": [
+      52,
+      48,
+      0,
+      45
+    ],
+    "single_neighbors_at_min": 248,
+    "single_costs": [
+      12,
+      12
+    ],
+    "before": 10,
+    "after": 8,
+    "joint_checks": 18335,
+    "certificate_before": [
+      [
+        2,
+        18,
+        20
+      ],
+      [
+        6,
+        2,
+        20
+      ],
+      [
+        33,
+        2,
+        23
+      ],
+      [
+        33,
+        34,
+        46
+      ],
+      [
+        39,
+        2,
+        21
+      ],
+      [
+        39,
+        34,
+        3
+      ],
+      [
+        48,
+        2,
+        46
+      ],
+      [
+        48,
+        18,
+        23
+      ],
+      [
+        50,
+        2,
+        3
+      ],
+      [
+        50,
+        18,
+        21
+      ]
+    ],
+    "certificate_after": [
+      [
+        2,
+        2,
+        3
+      ],
+      [
+        2,
+        18,
+        1
+      ],
+      [
+        6,
+        2,
+        1
+      ],
+      [
+        6,
+        34,
+        3
+      ],
+      [
+        33,
+        2,
+        2
+      ],
+      [
+        33,
+        34,
+        45
+      ],
+      [
+        48,
+        2,
+        45
+      ],
+      [
+        48,
+        18,
+        2
+      ]
+    ]
+  },
+  "lift": {
+    "width": 216,
+    "cases": [
+      {
+        "state": "before",
+        "kernel": "original",
+        "ccx": 420,
+        "cx": 4318
+      },
+      {
+        "state": "before",
+        "kernel": "V12",
+        "ccx": 420,
+        "cx": 4485
+      },
+      {
+        "state": "after",
+        "kernel": "original",
+        "ccx": 336,
+        "cx": 3050
+      },
+      {
+        "state": "after",
+        "kernel": "V12",
+        "ccx": 336,
+        "cx": 3001
+      }
+    ],
+    "coefficient_comparisons": 1492992,
+    "anf_mismatches": 0
+  },
+  "additional_gf4_circuits": 20
+}
